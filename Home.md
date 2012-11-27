@@ -1,1 +1,1 @@
-Welcome to the FFT_eval wiki!
+![spectral scan screenshot](http://packetmixer.de/sdl_spec_scan2.png)
